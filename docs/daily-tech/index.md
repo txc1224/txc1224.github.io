@@ -12,6 +12,7 @@ description: '每天自动聚合 HackerNews 热门文章与 GitHub Trending 项�
 ## 最新文章
 
 <!-- DAILY_TECH_INDEX_START -->
+- [2027-01-02](/daily-tech/2027-01-02)
 - [2027-01-01](/daily-tech/2027-01-01)
 - [2026-12-31](/daily-tech/2026-12-31)
 - [2026-12-30](/daily-tech/2026-12-30)
@@ -41,5 +42,4 @@ description: '每天自动聚合 HackerNews 热门文章与 GitHub Trending 项�
 - [2026-12-05](/daily-tech/2026-12-05)
 - [2026-12-03](/daily-tech/2026-12-03)
 - [2026-12-02](/daily-tech/2026-12-02)
-- [2026-12-01](/daily-tech/2026-12-01)
 <!-- DAILY_TECH_INDEX_END -->
